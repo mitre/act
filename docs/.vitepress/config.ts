@@ -87,7 +87,8 @@ export default defineConfig({
 
     nav: [
       { text: 'Home', link: '/' },
-      { text: 'About', link: '/about/' },
+      { text: 'Why ACT?', link: '/about/' },
+      { text: 'How ACT Works', link: '/about/how-act-works' },
       { text: 'Templates', link: '/about/templates' },
       { text: 'Agentic ACT', link: '/about/agentic-act' },
       // { text: 'Blog', link: '/blog/' },
