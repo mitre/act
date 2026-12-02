@@ -6,6 +6,10 @@ outline: 2
 
 # Why ACT Matters
 
+MITRE Adaptive Cybersecurity Testing (ACT) helps organizations **decide which cybersecurity risks to address first and which to accept**. ACT draws on Risk Information Sources (RIS) to understand what the system does, which safeguards are working, and what could disrupt the mission.
+
+Start with what you already have. Evidence that a requirement **is** met is as valuable as evidence that it is _unmet_*. Running configurations, events reported in the news, and conflicts between requirements can also change how you understand a risk.
+
 ## The Problem
 
 A compliance assessment only shows which existing requirements a system meets and fails, but it doesn't understand or consider the context and impact of compliance or non-compliance. ACT considers all of your compliance assessment results alongside other operational evidence, changes in the threat environment, and other available context. That gives decision-makers a strong and defendable basis for deciding what puts the mission at risk, which compliance issues to address, and which resulting risks to accept.
@@ -50,7 +54,7 @@ The Authorizing Official asks the team to fix all 137 findings immediately. The 
 2. Prioritize risks by how likely they are and how much they could affect the mission. Give decision-makers options with clear costs and trade-offs.
 3. Record what will be addressed, what risk will be accepted, and why.
 
-[How ACT Works](/introduction/how-act-works) explains how teams carry out these steps.
+[How ACT Works](/about/how-act-works) explains how teams carry out these steps.
 
 <style scoped>
 .example-intro {

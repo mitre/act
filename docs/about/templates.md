@@ -4,7 +4,7 @@ description: Download the full ACT template set or choose individual files for p
 outline: 2
 ---
 
-# MITRE ACT™ Templates
+# ACT Templates
 
 The ACT process templates below are intended to be tailored and customized for your organization and your assessment scope - make the process work for you and your specific needs and goals.
 

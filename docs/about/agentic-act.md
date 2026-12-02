@@ -5,7 +5,7 @@ description: Agentic ACT is in active development to help risk assessors review 
 
 # Agentic ACT
 
-Agentic ACT (AACT) is an AI-assisted tool built around the MITRE ACT assessment process. It is in active development, with release planned for 2027. Its goal is to give risk assessors more time for analysis by speeding up the work of organizing, comparing, and summarizing evidence.
+Agentic ACT (AACT) is an AI-assisted tool built around the MITRE ACT assessment process. It is in active development, with **release planned for 2027**. Its goal is to give risk assessors more time for analysis by speeding up the work of organizing, comparing, and summarizing evidence.
 
 ## From evidence to a draft risk statement
 
@@ -13,7 +13,7 @@ AACT is designed to review sources such as system documentation, vulnerability s
 
 ![Agentic ACT workflow. Ingest evidence, build a knowledge graph, retrieve and reason over evidence, generate risk insights, then send them for human review and approval.](/images/AACT-workflow.png)
 
-In the [disaster response example](/introduction/how-act-works), AACT could bring together controls assessment results, running configurations, and threat reporting with interviews about how the portal supports personnel deployment. It could then draft a risk statement about unauthorized access disrupting that work, with links to the evidence. The assessor checks that the evidence is current and relevant before approving or revising the draft.
+In the [disaster response example](/about/#a-cybersecurity-example), AACT could bring together controls assessment results, running configurations, and threat reporting with interviews about how the portal supports personnel deployment. It could then draft a risk statement about unauthorized access disrupting that work, with links to the evidence. The assessor checks that the evidence is current and relevant before approving or revising the draft.
 
 ## Assessors direct the work
 
@@ -25,4 +25,4 @@ AACT is designed to support on-device models, organization-hosted models, and co
 
 ## Use ACT today
 
-Learn [the ACT process](/introduction/) or see [which manual templates document the portal finding and risk](/introduction/how-act-works#risk-based-decision-making-framework).
+Learn [the ACT process](/about/) or see [which manual templates document the portal finding and risk](/about/how-act-works#risk-based-decision-making-framework).

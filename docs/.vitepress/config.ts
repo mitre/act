@@ -87,20 +87,21 @@ export default defineConfig({
 
     nav: [
       { text: 'Home', link: '/' },
-      { text: 'Introduction', link: '/introduction/' },
-      { text: 'Templates', link: '/templates' },
-      { text: 'Agentic ACT', link: '/agentic-act' },
+      { text: 'About', link: '/about/' },
+      { text: 'Templates', link: '/about/templates' },
+      { text: 'Agentic ACT', link: '/about/agentic-act' },
       // { text: 'Blog', link: '/blog/' },
     ],
 
     sidebar: {
-      '/introduction/': [
+      '/about/': [
         {
-          text: 'Introduction',
-          link: '/introduction/',
+          text: 'Why ACT Matters',
+          link: '/about/',
           items: [
-            { text: 'Why ACT Matters', link: '/introduction/why-act-matters' },
-            { text: 'How ACT Works', link: '/introduction/how-act-works' },
+            { text: 'How ACT Works', link: '/about/how-act-works' },
+            { text: 'Templates', link: '/about/templates' },
+            { text: 'Agentic ACT', link: '/about/agentic-act' },
           ],
         },
       ],
