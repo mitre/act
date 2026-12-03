@@ -16,12 +16,12 @@ A compliance assessment only shows which existing requirements a system meets an
 
 ## A Medical Example
 
+<div class="example-layout">
+<img class="example-image" src="/images/clipboard-medical.png" alt="" width="277" height="351" loading="lazy" />
+
 ### What the doctor found
 
-<div class="example-intro">
-  <img src="/images/clipboard-medical.png" alt="" width="277" height="351" loading="lazy" />
-  <p>Imagine a medical assessment that flags elevated cholesterol and an unexpected result on a shoulder scan. You also tell your doctor that recurring foot pain makes it hard to keep up with your child and train for a half-marathon.</p>
-</div>
+Imagine a medical assessment that flags elevated cholesterol and an unexpected result on a shoulder scan. You also tell your doctor that recurring foot pain makes it hard to keep up with your child and train for a half-marathon.
 
 ### What happens when everything is urgent
 
@@ -31,14 +31,16 @@ The doctor treats every flagged result as equally urgent and orders follow-up te
 
 **Address the foot pain first so you can stay active and train for the race.** In this example, the doctor weighs the other findings against your health history and discusses which need follow-up and when. You leave with a plan that reflects both your health risks and what you want to be able to do.
 
+</div>
+
 ## A Cybersecurity Example
+
+<div class="example-layout">
+<img class="example-image" src="/images/clipboard-cyber.png" alt="" width="294" height="349" loading="lazy" />
 
 ### What the compliance assessors found
 
-<div class="example-intro">
-  <img src="/images/clipboard-cyber.png" alt="" width="294" height="349" loading="lazy" />
-  <p>A federal agency system supports disaster response coordination. A routine security controls assessment identifies 137 findings, including missing multifactor authentication (MFA) on a public-facing personnel deployment portal, a missing patch on a restricted admin portal, and a default SNMP configuration on a decommissioned interface.</p>
-</div>
+A federal agency system supports disaster response coordination. A routine security controls assessment identifies 137 findings, including missing multifactor authentication (MFA) on a public-facing personnel deployment portal, a missing patch on a restricted admin portal, and a default SNMP configuration on a decommissioned interface.
 
 ### What happens when everything is urgent
 
@@ -47,6 +49,8 @@ The Authorizing Official asks the team to fix all 137 findings immediately. The 
 ### What ACT prioritizes
 
 **Secure the public-facing portal first to protect personnel deployment during disaster response.** The team confirms how users sign in and considers who is targeting similar organizations. The admin portal meets its network access requirement, and the running firewall configuration confirms that safeguard. The team schedules the patch around emergency operations. It also verifies that the decommissioned interface is unreachable before the Authorizing Official accepts its remaining risk.
+
+</div>
 
 ## What ACT changes
 
@@ -57,39 +61,26 @@ The Authorizing Official asks the team to fix all 137 findings immediately. The 
 [How ACT Works](/about/how-act-works) explains how teams carry out these steps.
 
 <style scoped>
-.example-intro {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) 140px;
-  align-items: center;
-  gap: 1rem 1.25rem;
-  margin-block: 1rem;
+.example-layout {
+  display: flow-root;
+  margin-top: 1rem;
 }
 
-.example-intro img {
-  grid-column: 2;
-  grid-row: 1;
+.example-image {
+  display: block;
   width: 140px;
   height: auto;
+  margin-inline: auto;
 }
 
-.example-intro p {
-  grid-column: 1;
-  grid-row: 1;
-  margin: 0;
-}
-
-@media (max-width: 640px) {
-  .example-intro {
-    grid-template-columns: minmax(0, 1fr);
+@media (min-width: 641px) {
+  .example-image {
+    float: right;
+    margin: 0 0 0.75rem 1.25rem;
   }
 
-  .example-intro img {
-    grid-column: 1;
-    justify-self: center;
-  }
-
-  .example-intro p {
-    grid-row: 2;
+  .example-image + h3 {
+    margin-top: 0;
   }
 }
 </style>
