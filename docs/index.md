@@ -17,7 +17,7 @@ hero:
     - theme: alt
       text: How ACT works
       link: /about/how-act-works
-    - theme: alt
+    - theme: brand
       text: Templates
       link: /about/templates
     - theme: alt
