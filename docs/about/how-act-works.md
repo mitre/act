@@ -37,7 +37,7 @@ The public portal’s sign-in configuration, relevant threat reporting, and the 
 
 The team prioritizes MFA on the public portal and works with the system owner to schedule the admin patch around critical operations. It records the sources it relied on, the safeguards it verified, how it handled conflicting requirements, and the risk that remains.
 
-Record the portal finding in the [Security Assessment Findings spreadsheet (C-05)](/about/templates#collect-evidence) and the risk decision in the [Risk Assessment Risks spreadsheet (C-06)](/about/templates#analyze-risk).
+Record the portal finding in the Security Assessment Findings spreadsheet (C-05) and the risk decision in the Risk Assessment Risks spreadsheet (C-06).
 
 ## Put ACT into practice
 
@@ -47,8 +47,8 @@ Start with the risk information you already have. Inventory available evidence a
 
 ### Plan your assessment {#getting-started-with-act}
 
-1. Review the [ACT Handbook](/about/templates#handbook-and-fact-sheet) and use the [Preliminary Intake Form (P-01)](/about/templates#plan-the-assessment) to capture the mission, stakeholders, and available evidence. For the disaster response team, that means identifying who depends on the deployment portal and what the team already knows about sign-in and access.
+1. Review the ACT Handbook and use the Preliminary Intake Form (P-01) to capture the mission, stakeholders, and available evidence. For the disaster response team, that means identifying who depends on the deployment portal and what the team already knows about sign-in and access.
 2. Agree with the system team on the assessment boundary and scope. Choose one of ACT’s four levels of assessment rigor based on what the assessment needs to establish.
 3. Record those choices in a risk assessment plan, a security assessment plan, or both, depending on the work in scope.
 
-The [planning templates](/about/templates#plan-the-assessment) include the intake form, assessment plans, and guidance on rigor. The [downloadable ACT Handbook](/about/templates#handbook-and-fact-sheet) walks through the full process.
+The [Templates page](/about/templates) will provide the intake form, assessment plans, guidance on rigor, and the ACT Handbook.

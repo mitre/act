@@ -8,6 +8,7 @@ export default defineConfig({
   description: 'Adaptive Cybersecurity Testing - Risk-Based Security Assessment Framework',
   cleanUrls: true,
   lastUpdated: true,
+  srcExclude: ['about/templates_backup.md'],
 
   sitemap: {
     hostname: 'https://act.mitre.org',
